@@ -1,0 +1,1 @@
+# FastAPI climate analytics service

@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #020617;
+}
+
+.glass-panel {
+  @apply rounded-2xl border border-white/10 bg-white/[0.04] shadow-glass backdrop-blur-xl;
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-sky-300 via-violet-300 to-emerald-300 bg-clip-text text-transparent;
+}
+
+.map-tiles {
+  filter: saturate(1.05) hue-rotate(-8deg) brightness(0.85) contrast(1.05);
+}

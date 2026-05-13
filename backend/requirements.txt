@@ -1,0 +1,25 @@
+# API
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.0
+
+# Data & Big Data
+pandas==2.2.3
+pyarrow==18.1.0
+pyspark==3.5.4
+kafka-python==2.0.2
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+asyncpg==0.30.0
+
+# ML & Reports
+numpy==2.2.1
+scikit-learn==1.6.0
+reportlab==4.2.5
+
+# Utils
+python-dotenv==1.0.1
+httpx==0.28.1
